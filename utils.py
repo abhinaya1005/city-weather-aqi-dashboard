@@ -7,7 +7,10 @@ from time import time
 # ---------------------------
 # API Key
 # ---------------------------
-API_KEY = "89a2ff0a9683ae990c68905624183681"
+import os
+
+API_KEY = os.getenv("OPENWEATHER_API_KEY")
+
 
 # ---------------------------
 # File for historical data
@@ -137,5 +140,6 @@ def get_weather_cached(city):
     CACHE[city] = (time(), (weather, aqi_value))
 
     return weather, aqi_value
+
 
 
