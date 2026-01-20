@@ -1,0 +1,38 @@
+st.markdown("""
+<style>
+.stApp {
+    background: linear-gradient(to bottom right, #f9fafb, #f3f4f6);
+}
+
+/* ---------- FIX INPUT VISIBILITY ---------- */
+input, textarea {
+    background-color: #ffffff !important;
+    color: #111827 !important;   /* dark text */
+    border-radius: 8px !important;
+}
+
+label, .stTextInput label {
+    color: #111827 !important;
+}
+
+/* placeholder text */
+::placeholder {
+    color: #6b7280 !important;
+}
+/* ------------------------------------------ */
+
+.card {
+    background: white;
+    border-radius: 16px;
+    padding: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    border: 1px solid #eee;
+}
+
+.aqi-good {color:#16a34a; font-weight:600;}
+.aqi-fair {color:#84cc16; font-weight:600;}
+.aqi-moderate {color:#f59e0b; font-weight:600;}
+.aqi-poor {color:#ef4444; font-weight:600;}
+.aqi-verypoor {color:#7f1d1d; font-weight:600;}
+</style>
+""", unsafe_allow_html=True)
